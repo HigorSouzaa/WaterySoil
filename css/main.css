@@ -1,0 +1,128 @@
+/* Imports */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap");
+
+/* Variaveis */
+:root {
+  --cor-principal: #2563eb;
+  --cor-principal-hover: #1d4ed8;
+  --cor-secundaria: #f2f2f2;
+  --font-sm: 1rem;
+  --font-md: 1.2rem;
+  --font-lg: 1.4rem;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --cor-green: #62de75;
+  --cor-red: #ff4848;
+  --cor-purple: #c165ff;
+  --border-sm: 0.375rem;
+  --border-md: 0.5rem;
+  --border-lg: 0.8rem;
+  --padding-sm: 0.375rem;
+  --padding-md: 0.5rem;
+  --padding-lg: 0.8rem;
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset geral */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Configuração do body */
+body {
+  font-family: "Noto Sans", Arial, Helvetica, sans-serif;
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+header {
+  position: fixed;
+  padding: 0.6rem 2.5rem;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: var(--shadow-sm);
+  z-index: 1000;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-left img {
+  width: 54px;
+  border: var(--border-md);
+  margin-right: 0.532rem;
+}
+
+.header-left h1 {
+  letter-spacing: 0.083rem;
+  color: var(--cor-principal);
+}
+
+.header-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-right nav img {
+  display: none;
+  width: 54px;
+}
+
+.header-right ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 2.824rem;
+}
+
+.header-right li a {
+  text-decoration: none;
+  color: var(--cor-principal);
+  font-size: var(--font-sm);
+}
+
+.header-right li button {
+  padding: 0.5rem 1.5rem;
+  background-color: var(--cor-principal);
+  color: white;
+  border: none;
+  border-radius: var(--border-md);
+}
+
+.header-right li button:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.header-right li button a {
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .header-right ul {
+    display: none;
+  }
+
+  .header-right nav img {
+    display: flex;
+    width: 28px;
+  }
+}
